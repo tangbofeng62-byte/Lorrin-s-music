@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>lorrin的music</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <h1>lorrin<span>的music</span></h1>
+    </header>
+
+    <main>
+        <section class="album-covers">
+            <div class="album" data-song="music/genius.mp3">
+                <div class="cover"></div>
+                <h2>不称职的天才</h2>
+                <p>王以太</p>
+                <div class="play-button"><i class="fas fa-play"></i></div>
+            </div>
+            <div class="album" data-song="music/anxiety.mp3">
+                <div class="cover"></div>
+                <h2>焦虑</h2>
+                <p>Asen</p>
+                <div class="play-button"><i class="fas fa-play"></i></div>
+            </div>
+        </section>
+
+        <section class="player">
+            <div class="player-controls">
+                <div class="song-info">
+                    <h3 id="current-song">选择歌曲开始播放</h3>
+                    <p id="current-artist"></p>
+                </div>
+                <div class="controls">
+                    <button id="prev-btn"><i class="fas fa-step-backward"></i></button>
+                    <button id="play-btn"><i class="fas fa-play"></i></button>
+                    <button id="next-btn"><i class="fas fa-step-forward"></i></button>
+                </div>
+                <div class="progress-container">
+                    <div class="progress-bar">
+                        <div class="progress"></div>
+                    </div>
+                    <div class="time-display">
+                        <span id="current-time">0:00</span> / <span id="duration">0:00</span>
+                    </div>
+                </div>
+            </div>
+            <audio id="audio-player" src=""></audio>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
